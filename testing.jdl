@@ -1,0 +1,22 @@
+entity UserInfo {
+	accountId Long,
+	shopId Long
+}
+
+entity MyAccount {
+	balance BigDecimal,
+	type AccountType
+}
+
+enum AccountType {
+    PERSONAL, COMPANY
+}
+
+relationship OneToOne {
+	UserInfo{user(login)} to @OnDelete("CASCADE") @Id User with builtInEntity,
+	UserInfo{defaultAccount} to MyAccount
+}
+
+paginate MyAccount with infinite-scroll
+service * with serviceClass
+dto * with mapstruct
