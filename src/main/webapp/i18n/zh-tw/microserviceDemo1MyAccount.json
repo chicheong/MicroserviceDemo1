@@ -1,0 +1,27 @@
+{
+  "microserviceDemo1App": {
+    "microserviceDemo1MyAccount": {
+      "home": {
+        "title": "My Accounts",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "建立一筆新的 My Account",
+        "createOrEditLabel": "建立或編輯 My Account",
+        "search": "搜尋 My Account",
+        "notFound": "No My Accounts found"
+      },
+      "created": "新的 My Account 建立成功，識別碼為 {{ param }}",
+      "updated": "識別碼為 {{ param }} 的 My Account 更新成功",
+      "deleted": "識別碼為 {{ param }} 的 My Account 刪除成功",
+      "delete": {
+        "question": "您確定要刪除 My Account {{ id }} 嗎?"
+      },
+      "detail": {
+        "title": "My Account"
+      },
+      "id": "ID",
+      "balance": "Balance",
+      "type": "Type",
+      "userInfo": "User Info"
+    }
+  }
+}

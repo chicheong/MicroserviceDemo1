@@ -1,0 +1,25 @@
+{
+  "annotations": {
+    "changelogDate": "20261203180938"
+  },
+  "applications": ["*"],
+  "clientRootFolder": "microserviceDemo1",
+  "databaseType": "sql",
+  "dto": "mapstruct",
+  "fields": [
+    {
+      "fieldName": "balance",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "type",
+      "fieldType": "AccountType",
+      "fieldValues": "PERSONAL,COMPANY"
+    }
+  ],
+  "microserviceName": "microserviceDemo1",
+  "name": "MyAccount",
+  "pagination": "infinite-scroll",
+  "relationships": [],
+  "service": "serviceClass"
+}

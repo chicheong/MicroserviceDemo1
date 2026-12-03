@@ -1,0 +1,28 @@
+{
+  "microserviceDemo1App": {
+    "microserviceDemo1UserInfo": {
+      "home": {
+        "title": "User Infos",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new User Info",
+        "createOrEditLabel": "Create or edit a User Info",
+        "search": "Search for User Info",
+        "notFound": "No User Infos found"
+      },
+      "created": "A new User Info is created with identifier {{ param }}",
+      "updated": "A User Info is updated with identifier {{ param }}",
+      "deleted": "A User Info is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete User Info {{ id }}?"
+      },
+      "detail": {
+        "title": "User Info"
+      },
+      "id": "ID",
+      "accountId": "Account Id",
+      "shopId": "Shop Id",
+      "user": "User",
+      "defaultAccount": "Default Account"
+    }
+  }
+}

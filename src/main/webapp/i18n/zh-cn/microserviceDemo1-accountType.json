@@ -1,0 +1,9 @@
+{
+  "microserviceDemo1App": {
+    "AccountType": {
+      "null": "",
+      "PERSONAL": "PERSONAL",
+      "COMPANY": "COMPANY"
+    }
+  }
+}
